@@ -1,11 +1,11 @@
 # AGENTS.md
 
 ## Commands
-- Install with `pnpm install`; this repo uses `pnpm-lock.yaml`, not npm/yarn locks.
-- Run the dev server with `pnpm dev` (`vite --mode development --port 8080`).
-- Production build: `pnpm build`; development-mode build: `pnpm build:dev`.
-- Type check with `pnpm type-check` (`vue-tsc --noEmit`). There are no lint or test scripts in `package.json`.
-- Preview a built app with `pnpm preview` on port 8080.
+- Install with `npm install`; this repo commits `package-lock.json` and has no pnpm/yarn lockfile.
+- Dev server: `npm run dev` (`vite --mode development --port 8080`).
+- Production build: `npm run build`; development-mode build: `npm run build:dev`.
+- Type check: `npm run type-check` (`vue-tsc --noEmit`). There are no lint or test scripts in `package.json`.
+- Preview a built app with `npm run preview` on port 8080.
 
 ## App Shape
 - This is a Vue 3 + Vite + TypeScript SPA using Ant Design Vue, Vue Router 4, Vuex 4, axios, and `wangeditor`.
@@ -24,5 +24,5 @@
 - Existing code declares those globals manually: `echarts`, `hexMd5`, `KEY`, and `SessionStorage`. Do not replace them with imports unless you migrate all call sites and typings.
 
 ## Verification Notes
-- For TypeScript/Vue changes, run `pnpm type-check` at minimum; add `pnpm build` when changing Vite config, env usage, routing, or public globals.
+- For TypeScript/Vue changes, run `npm run type-check` at minimum; add `npm run build` when changing Vite config, env usage, routing, or public globals.
 - There is no committed automated test suite, CI workflow, ESLint, or formatter config to rely on; keep edits consistent with nearby `.vue` Composition API patterns and Ant Design Vue component usage.
